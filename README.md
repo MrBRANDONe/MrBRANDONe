@@ -46,6 +46,7 @@ Windows Diagnostic Tool
 A PowerShell-based diagnostic tool designed for Level 1 IT support, Windows systems and network troubleshooting.
 
 Technologies: PowerShell, Windows and Networking.
+[View project](https://github.com/MrBRANDONe/Windows-Diagnostic-Tool)
 
 ---
 
